@@ -2,6 +2,7 @@
 
 
 1. Username Enumeration: A careless developer mistake has created a username enumeration vulnerability. Determine which color has the vulnerability. You can use the existing username "jmonroe99" as a test. Next, figure out what mistake the developer made.
+![user_enumeration](https://user-images.githubusercontent.com/88735919/198905881-990da8e9-432c-4431-8dc0-243cee5e59f4.gif)
 
 
 
