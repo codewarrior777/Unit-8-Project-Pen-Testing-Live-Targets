@@ -5,6 +5,8 @@
 
 ![user_enumeration111](https://user-images.githubusercontent.com/88735919/198906116-fa7a289e-da3e-4b3e-acc6-dc9f22c423f2.gif)
 
+GREEN (Error displayed is not BOLD when non-existant user tries to log in USERNAME field)
+
 
 
 2. Insecure Direct Object Reference: One of the three sites is missing code which would prevent some sensitive information from being made public. Determine which color has the vulnerability. Then, figure out what the other two sites did correctly to prevent the information leak.
