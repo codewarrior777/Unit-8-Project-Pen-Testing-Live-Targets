@@ -19,7 +19,7 @@ GREEN (Error displayed is not BOLD when non-existant user tries to log in USERNA
  2.  One of the three sites is missing code which would prevent some sensitive information from being made public. Determine which color has the vulnerability. Then, figure out what the other two sites did correctly to prevent the information leak.
 
 ![insecure_direct_object_reference](https://user-images.githubusercontent.com/88735919/198918334-9729072f-d7ef-450b-9892-1af861bc863c.gif)
-RED has the vulnerabilitie about the same salesperson.
+RED has the vulnerability about the same salesperson.
 
 ![_SQL__INJECTION](https://user-images.githubusercontent.com/88735919/198921987-6c5eb4b6-3c19-4e5f-8cd9-6f54c571fa70.png)
 
