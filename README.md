@@ -6,6 +6,7 @@ Total hours= 32
 
 ![user_enumeration111](https://user-images.githubusercontent.com/88735919/198906116-fa7a289e-da3e-4b3e-acc6-dc9f22c423f2.gif)
 
+
 GREEN (Error displayed is not BOLD when non-existant user tries to log in USERNAME field)
 
 
@@ -13,16 +14,17 @@ GREEN (Error displayed is not BOLD when non-existant user tries to log in USERNA
 2. Insecure Direct Object Reference: One of the three sites is missing code which would prevent some sensitive information from being made public. Determine which color has the vulnerability. Then, figure out what the other two sites did correctly to prevent the information leak.
 
 ![insecure_direct_object_reference](https://user-images.githubusercontent.com/88735919/198918334-9729072f-d7ef-450b-9892-1af861bc863c.gif)
-
+Red has the vulnerabilitie about the same salesperson.
 
 3. SQL Injection: Most of the data input received by these websites is being sanitized properly. However, one of the three sites has one place where the input is not being sanitized before being used in an SQL query. Determine which color has the vulnerability.
 
 ![sql_injection](https://user-images.githubusercontent.com/88735919/198912058-113b3aa9-0d81-4191-b1a8-fcbaf3d430a8.gif)
-
+Blue received the SQL injection.
 
 4. Cross-Site Scripting: All three sites do a good job of protecting against a reflected XSS attack. However, one of the sites has a mistake which leaves the site vulnerable to a stored XSS attack. A reflected XSS attack would be easy to reveal, while a stored XSS does not provide instant feedback. You will need to log into the admin area and look through the CMS in order to "spring the trap" and find out if your attack succeeded. Determine which color has the vulnerability. Remember, others will be attacking these sites alongside you. Use your name in the XSS so that your results won't be confused with anyone else's (example: <script>alert('Mallory found the XSS!');</script>).
 
 ![cross-site-scripting](https://user-images.githubusercontent.com/88735919/198907741-b9a72ebf-bbc7-4ce1-ad4d-4000635c549a.gif)
+Green has the vulnerability.
 
 
 
