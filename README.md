@@ -56,5 +56,5 @@ There are many ways an attacker could get or set the session ID in the real worl
 Burp was able to check the token at RED
 ## Notes
 
-   Find the vulnerabilites at the mirror https://35.184.88.145/ was the best way to apply the concepts that we are receiving in the Cybersecurtity class. For me the challenge was the review of concepts from past classes to get into the vulnerabilties but once I refreshed my understanding about the cyber subject,attacking the mirror was really interesting and enjoyable.
+   Find the vulnerabilites at the mirror https://35.184.88.145/ was the best way to apply the concepts that we are receiving in the Cybersecurtity class. For me the challenge was the review of concepts from past classes to get into the vulnerabilties but once I refreshed my understanding about the cyber subject, attacking the mirror was really interesting and enjoyable.
 
