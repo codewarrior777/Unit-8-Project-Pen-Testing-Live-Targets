@@ -1,4 +1,5 @@
 # Unit-8-Project-Pen-Testing-Live-Targets-ID#48492
+Total hours= 32
 
 
 1. Username Enumeration: A careless developer mistake has created a username enumeration vulnerability. Determine which color has the vulnerability. You can use the existing username "jmonroe99" as a test. Next, figure out what mistake the developer made.
@@ -11,6 +12,7 @@ GREEN (Error displayed is not BOLD when non-existant user tries to log in USERNA
 
 2. Insecure Direct Object Reference: One of the three sites is missing code which would prevent some sensitive information from being made public. Determine which color has the vulnerability. Then, figure out what the other two sites did correctly to prevent the information leak.
 
+![insecure_direct_object_reference](https://user-images.githubusercontent.com/88735919/198918334-9729072f-d7ef-450b-9892-1af861bc863c.gif)
 
 
 3. SQL Injection: Most of the data input received by these websites is being sanitized properly. However, one of the three sites has one place where the input is not being sanitized before being used in an SQL query. Determine which color has the vulnerability.
