@@ -30,7 +30,7 @@ BLUE received the SQL injection.
 
 ![_CROSS_SITE_SCRIPTING](https://user-images.githubusercontent.com/88735919/198922151-09b8d1da-be1f-4f66-9f90-df894b53266a.png)
 
-4. All three sites do a good job of protecting against a reflected XSS attack. However, one of the sites has a mistake which leaves the site vulnerable to a stored XSS attack. A reflected XSS attack would be easy to reveal, while a stored XSS does not provide instant feedback. You will need to log into the admin area and look through the CMS in order to "spring the trap" and find out if your attack succeeded. Determine which color has the vulnerability. Remember, others will be attacking these sites alongside you. Use your name in the XSS so that your results won't be confused with anyone else's (example: <script>alert('Mallory found the XSS!');</script>).
+4. All three sites do a good job of protecting against a reflected XSS attack. However, one of the sites has a mistake which leaves the site vulnerable to a stored XSS attack. A reflected XSS attack would be easy to reveal, while a stored XSS does not provide instant feedback. You will need to log into the admin area and look through the CMS in order to "spring the trap" and find out if your attack succeeded. Determine which color has the vulnerability. Remember, others will be attacking these sites alongside you. Use your name in the XSS so that your results won't be confused with anyone else's (example: <script>alert Gustavo found the XSS!');</script>).
 
 ![cross-site-scripting](https://user-images.githubusercontent.com/88735919/198907741-b9a72ebf-bbc7-4ce1-ad4d-4000635c549a.gif)
 GREEN has the vulnerability.
